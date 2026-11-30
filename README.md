@@ -25,12 +25,22 @@ needed for the class.
 
 ## Previous editions
 
-Every edition is kept as a git tag in each repository, so the material as
-delivered that year can be relaunched exactly as it was:
+Every edition is kept as a git tag in each repository (for example `2025-26`),
+with the notebooks, models and data exactly as they were delivered that year.
+
+From 2026-27 on, each repository also pins its software environment, so an
+edition can be relaunched on Binder as it ran in class: put its tag in place of
+`HEAD` in the badge link.
 
 ```
-https://mybinder.org/v2/gh/ArnauMontagud/CSB_signalling/2025-26
+https://mybinder.org/v2/gh/ArnauMontagud/<repository>/<tag>
 ```
+
+The `2025-26` tags come from before the pinning. They keep the material, but
+Binder would install today's versions of the software, so they are a record of
+what was taught rather than something guaranteed to run. The signalling one,
+for instance, would stop at the attractor analysis: with the GINsim build and
+the Java version that conda installs today, `biolqm.fixpoints` is missing.
 
 ## Repositories
 
